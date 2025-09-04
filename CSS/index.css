@@ -1,4 +1,8 @@
-
+.slogan-content{
+    text-align: center;
+    background-image: url(../img/Design_sem_nome-removebg-preview.png) no-repeat center center/cover;
+    
+}
 
 main{
     padding: 2rem;
@@ -47,4 +51,15 @@ section p{
 
 .btn:hover{
     background-color: coral;
+}
+
+.sobre{
+    text-align: center;
+
+}
+
+.foto-cantina{
+    max-width: 1000px;
+    height: 50%;
+    width: 50%;
 }
